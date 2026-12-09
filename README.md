@@ -99,7 +99,6 @@ MP4 و MP3 و M4A و WebM و GIF، تصغير حجم الفيديو، وقص ا�
 |---|---|
 | 🧩 `AEF-Download-Manager-Setup-x.y.z.exe` | **برنامج التثبيت (مستحسن):** اختصارات على سطح المكتب وقائمة ابدأ، وإزالة من لوحة التحكم |
 | 💼 `AEFDownloadManager.exe` | نسخة محمولة تشتغل على طول من غير تثبيت |
-| 🦊 `AEF-Firefox.xpi` | إضافة Firefox |
 
 > [!NOTE]
 > لو ظهرت رسالة **"Windows protected your PC"** اضغط **More info ← Run anyway**. الرسالة دي بتظهر لأي برنامج جديد مش موقّع رقمياً.
@@ -120,10 +119,12 @@ MP4 و MP3 و M4A و WebM و GIF، تصغير حجم الفيديو، وقص ا�
 بعد كل تحديث للبرنامج ادخل نفس الصفحة واضغط زرار التحديث ↻ على إضافة AEF.
 </details>
 
-<details>
-<summary><b>Firefox</b></summary>
+<details open>
+<summary><b>Firefox</b> 🦊 (من المتجر الرسمي)</summary>
 
-افتح `about:debugging#/runtime/this-firefox` ← **Load Temporary Add-on…** واختار `manifest.json` من مجلد `BrowserExtension-Firefox`.
+ثبّت الإضافة من متجر إضافات فايرفوكس: **[AEF Download Manager على addons.mozilla.org](https://addons.mozilla.org/firefox/addon/aef-download-manager/)** واضغط **Add to Firefox**.
+
+الإضافة بتفضل متثبتة وبتتحدّث لوحدها. محتاجة فايرفوكس 140 أو أحدث.
 </details>
 
 بعد ما تركّب الإضافة، هيظهر زرار **"Download this video"** فوق أي فيديو في المتصفح، والتحميلات هتروح للبرنامج لوحدها.
